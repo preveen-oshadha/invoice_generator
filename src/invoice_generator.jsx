@@ -243,7 +243,7 @@ export default function InvoiceGenerator() {
       <div className="inv-bottom-footer">
         <p className="inv-footer-name"><strong>{company.name}</strong></p>
         <p className="inv-footer-detail">{numFont("238/04/A Welegewaththa, Pelawatta")}</p>
-        <p className="inv-footer-detail">{numFont("(+94) 777 852755")}</p>
+        <p className="inv-footer-detail">{numFont("077 0271 399")}</p>
         <p className="inv-footer-detail">preveenoshadha@gmail.com</p>
       </div>
     </div>
